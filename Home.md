@@ -23,9 +23,10 @@ paracraft will still use the files in *.pkg files, if you do not start paracraft
 
 So, to run in dev mode, you can create a `run.bat` file or in your visual studio to add following command line.
 ```
-paraengineclient.exe dev="%~dp0" loadpackage="paracraft"
+paraengineclient.exe dev="." loadpackage="npl_packages/paracraft/"
 ```
-Replace `%~dp0` with the your dev root directory or just installation directory of paracraft. 
+**Optional**: replace `dev="."` with the your dev root directory or just use "." to use the current working directory as dev directory. 
+**Optional**: `loadpackage="npl_packages/paracraft/"` is optional, since `NPL.load("npl_packages/paracraft/")` is called in the bootstrapper, we just leave it there in case you installed your package in a different folder. 
 
 When you start paracraft in dev mode, you will see in `log.txt` the following line
 ```
