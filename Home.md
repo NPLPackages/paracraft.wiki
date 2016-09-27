@@ -23,7 +23,7 @@ paracraft will still use the files in *.pkg files, if you do not start paracraft
 
 So, to run in dev mode, you can create a `run.bat` file or in your visual studio to add following command line.
 ```
-paraengineclient.exe dev="%~dp0"
+paraengineclient.exe dev="%~dp0" loadpackage="paracraft"
 ```
 Replace `%~dp0` with the your dev root directory or just installation directory of paracraft. 
 
