@@ -14,6 +14,7 @@ mkdir npl_packages
 cd npl_packages
 git clone https://github.com/NPLPackages/paracraft
 ```
+> please pull paracraft package from git regularly to stay up to date. 
 
 ### Run with NPL packages
 > Please note, according to [NPL package](https://github.com/LiXizhi/NPLRuntime/wiki/npl_packages), 
