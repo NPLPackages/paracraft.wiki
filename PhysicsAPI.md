@@ -10,7 +10,7 @@ local newObj = shapeFac:GetChild(0)
 shapeFac:SetField("origin", {})
 shapeFac:SetField("size", {})
 shapeFac:CallField("Create")
-local newObj = shapeFac:GetChild(0)
+local newObj = shapeFac:GetChild("LastObject")
 ```
 
 
