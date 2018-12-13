@@ -105,4 +105,8 @@ Basically, the file should export a table containing two functions
 
 For more information on what each of the command fields is, please refer to stand NPL code block definition files here
 
-https://github.com/NPLPackages/paracraft/tree/master/script/apps/Aries/Creator/Game/Code/CodeBlocklyDef
+> https://github.com/NPLPackages/paracraft/tree/master/script/apps/Aries/Creator/Game/Code/CodeBlocklyDef
+
+Once you have the correct file loaded for a given code block, it will use that file for all help tips in code block window when the user edits it. See below
+
+![image](https://user-images.githubusercontent.com/94537/49916052-fd897a00-fed3-11e8-92f0-3c2524a699ab.png)
