@@ -1,9 +1,10 @@
 ## Language Configuration File
 NPL language configuration file is used by code block in Paracraft. 
 It usually contains all functions in the left help panel of code block window. 
-If it is empty, it defaults to `standard NPL code block`, otherwise it will use the user defined file in world directory.
+If it is empty, it defaults to `standard NPL code block`, otherwise it will use the user-defined file in world directory.
 
 ![image](https://user-images.githubusercontent.com/94537/49916052-fd897a00-fed3-11e8-92f0-3c2524a699ab.png)
+![image](https://user-images.githubusercontent.com/94537/49921115-7d6d0f80-fee7-11e8-9390-11505589d761.png)
 
 Each code block can specify its own language configuration file, by right click the code button. 
 
