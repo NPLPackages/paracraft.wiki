@@ -30,8 +30,8 @@ use the lib:
 ]]
 local MyLanguage = NPL.export();
 local categories = {
-    {name = "Hello", text = "Hello", colour = "#0078d7", },
-    {name = "Control", text = "Control", colour = "#d83b01", },
+	{name = "Hello", text = "Hello", colour = "#0078d7", },
+	{name = "Control", text = "Control", colour = "#d83b01", },
 };
 local all_cmds = {
 -----------------------
@@ -51,15 +51,16 @@ local all_cmds = {
 	canRun = true,
 	previousStatement = true,
 	nextStatement = true,
-	func_description = 'say(%s)',
+	func_description = 'Hello(%s)',
 	ToNPL = function(self)
-		return string.format('say("%s")\n', self:getFieldValue('text'));
+		return string.format('Hello("%s")\n', self:getFieldValue('text'));
 	end,
 	examples = {{desc = "say hello ", canRun = true, code = [[
 say("Hello!")
 wait(1)
 say("")
 ]]}},
+},
 -----------------------
 {
 	type = "Hello2", 
@@ -89,11 +90,12 @@ say("")
 },
 
 };
+
 function MyLanguage.GetCategoryButtons()
-    return categories;
+	return categories;
 end
 function MyLanguage.GetAllCmds()
-    return all_cmds;
+	return all_cmds;
 end
 ```
 
