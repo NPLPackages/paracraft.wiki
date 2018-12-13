@@ -10,7 +10,9 @@ Each code block can specify its own language configuration file, by right click 
 ![image](https://user-images.githubusercontent.com/94537/49914491-71278900-fecc-11e8-9e16-0c4ddf68cc02.png)
 
 See below for how to define your own custom language configuration file in your current world directory. 
-Settings are saved to each code block. We usually code custom language implemetations in other code blocks as global functions and then instruct your user to code in a special code block.
+Settings are saved to each code block. We usually code custom language implementations in other code blocks as global functions and then instruct your user to code in a special code block.
+
+![image](https://user-images.githubusercontent.com/94537/49914701-4e49a480-fecd-11e8-9ead-91068368acc2.png)
 
 ## File Specifications
 The language file must be stored in a `*.npl` file. The content is a table containing all categories of functions
