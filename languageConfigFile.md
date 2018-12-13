@@ -88,3 +88,11 @@ function MyLanguage.GetAllCmds()
     return all_cmds;
 end
 ```
+
+Basically, the file should export a table containing two functions 
+- `GetCategoryButtons()`: which returns a list of all categories
+- `GetAllCmds()`: which returns a list of all commands (functions)
+
+For more information on what each of the command fields is, please refer to stand NPL code block definition files here
+
+https://github.com/NPLPackages/paracraft/tree/master/script/apps/Aries/Creator/Game/Code/CodeBlocklyDef
