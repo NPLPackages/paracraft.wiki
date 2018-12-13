@@ -9,7 +9,7 @@ If it is empty, it defaults to `standard NPL code block`.
 ## File Specifications
 The language file must be stored in a `*.npl` file. The content is a table containing all categories of functions
 
-For example
+For example, `Hello.npl` may look like below
 ```lua
 --[[
 Title: HelloLanguage
