@@ -111,3 +111,16 @@ For more information on what each of the command fields is, please refer to stan
 Once you have the correct file loaded for a given code block, it will use that file for all help tips in code block window when the user edits it. See below
 
 ![image](https://user-images.githubusercontent.com/94537/49916052-fd897a00-fed3-11e8-92f0-3c2524a699ab.png)
+
+## Example Config Files
+You can copy and paste these code to create your own language configuration file.
+
+> https://github.com/NPLPackages/paracraft/tree/master/script/apps/Aries/Creator/Game/Code/CodeBlocklyDef
+
+### With Basic Variable and Control 
+This is suitable for creating single file application. 
+
+```lua
+
+```
+
